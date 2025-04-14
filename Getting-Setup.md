@@ -40,6 +40,8 @@ To put the kywy in program upload mode:
 
 # Programming your own
 The fastest way to get started is to add a new file to the examples folder
+
 You can copy an existing example or make a new one. Say we make examples/my_program.rs
+
 You can now compile this program and upload it using the above 
 
