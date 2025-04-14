@@ -15,11 +15,16 @@ You should now have a working rust installation, we will test it in the next ste
 
 # Clone this repository and build an example
 open your terminal and go to your documents folder `cd Documents`
+
 clone this repo with `git clone https://github.com/KOINSLOT-Inc/kywy-rust/`
+
 This will create a copy of this repo in the folder, go to the new directory with `cd kywy-rust`
+
 Now try building and example `cargo build --release --example hello_world --target thumbv6m-none-eabi`
 this should take a minute and build the hello_world program
+
 Convert the output to a UF2 file 
+
 elf2uf2-rs target/thumbv6m-none-eabi/release/examples/hello_world
 
 you should now have a UF2 file in the target/thumbv6m-none-eabi/release/examples/ folder
